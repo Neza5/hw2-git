@@ -1,1 +1,4 @@
+Content of file 1
+First feature change
+Second feature change
 Third feature change
